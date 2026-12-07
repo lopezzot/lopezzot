@@ -1,5 +1,4 @@
-## Hi there 👋
-
+If you're going to use AI to write to me, send me the prompt instead.
 <!--
 **lopezzot/lopezzot** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
